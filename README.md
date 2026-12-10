@@ -1,8 +1,8 @@
 # Letter to Your Future Self: One Crypto Lesson
 
 [![Bounty](https://make.fun/badge/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc.svg)](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
-[![Rank](https://make.fun/badge/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc/zhongkeliu001-ship-it/letter-99c184bc-acct1/rank.svg)](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
-[![Reward](https://make.fun/badge/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc/zhongkeliu001-ship-it/letter-99c184bc-acct1/reward.svg)](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
+[![Rank](https://make.fun/badge/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc/zhongkeliu001-ship-it/makefun-crypto-letter/rank.svg)](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
+[![Reward](https://make.fun/badge/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc/zhongkeliu001-ship-it/makefun-crypto-letter/reward.svg)](https://make.fun/bounty/u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc)
 
 A short letter to my future self about one crypto lesson worth remembering:
 the night I sent 0.05 ETH to the wrong address because I trusted copy-paste
