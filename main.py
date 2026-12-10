@@ -4,6 +4,10 @@ Writes a single short letter to /output/entry.txt.
 Standard library only; deterministic output.
 """
 
+# The letter's point, in my own words: a costly mistake is only wasted if
+# it is forgotten. This script preserves one hard-won habit — verifying an
+# address aloud before sending — in the form of a note from the person who
+# paid for it to the person who must not pay again.
 import os
 
 LETTER = (
